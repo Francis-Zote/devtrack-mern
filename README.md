@@ -112,5 +112,19 @@ For each activity, record the prompt, what Code0 suggested, what you accepted/ch
 - No real-time updates, file attachments, email notifications or password reset flow.
 - JWT is stored in browser localStorage in this starter implementation; for a production deployment, consider secure HttpOnly cookies, refresh-token rotation, rate limiting and additional security monitoring.
 
-## Screenshots and demo
-Add screenshots to `screenshots/` and embed them here before submission. Add your deployed demo URL when available.
+## Screenshots
+
+### Login / Signup
+![Login](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Projects
+![Projects](screenshots/projects.png)
+
+### Task Board
+![Kanban](screenshots/taskboard.png)
+
+### Create Task
+![Create Task](screenshots/createtask.png)
