@@ -1,0 +1,11 @@
+import mongoose from 'mongoose';
+
+const projectSchema = new mongoose.Schema({
+  name: { type: String, required: true, trim: true, minlength: 2, maxlength: 100 },
+  description: { type: String, trim: true, maxlength: 1000, default: '' },
+  status: { type: String, enum: ['active', 'archived'], default: 'active' },
+  owner: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true }
+}, { timestamps: true });
+
+projectSchema.index({ owner: 1, updatedAt: -1 });
+export default mongoose.model('Project', projectSchema);
