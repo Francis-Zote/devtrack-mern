@@ -98,19 +98,42 @@ All protected routes require `Authorization: Bearer <token>`.
 - Try invalid MongoDB IDs and missing required fields; expect a clear 4xx response.
 
 ## Code0 AI development experience
-Complete this section with your actual Code0 usage. Do not claim tasks that you did not perform. Suggested evidence:
-1. Ask Code0 to review the Express route/controller separation; independently inspect the resulting imports and run the API.
-2. Ask Code0 to suggest validation cases for registration and task creation; independently test valid and invalid payloads.
-3. Ask Code0 to review Mongoose ownership checks; independently test cross-user access.
-4. Ask Code0 to help diagnose a frontend/API integration bug; reproduce the issue and verify the fix.
-5. Ask Code0 to review the README/setup steps; follow the steps from a clean terminal.
+AI Development Experience – Code0
 
-For each activity, record the prompt, what Code0 suggested, what you accepted/changed, how you verified it and the outcome.
+During the development and review of DevTrack, I used the Code0 VS Code extension, powered by GitHub Copilot CLI, to inspect the existing codebase, identify potential issues and evaluate implementation quality. I independently reviewed the suggestions against the source code and identified verification steps.
+
+Activity 1: Backend Architecture Review
+
+Prompt: Reviewed the Express backend architecture, including route/controller separation, models, middleware, API structure and error handling.
+
+Code0 suggestions: Identified potential improvements in database-operation consistency, authentication error handling, pagination, automated testing and service-layer separation.
+
+Action taken: Used the findings as an architectural review. No files were modified.
+
+Verification: Reviewed the referenced route, controller, model and middleware files.
+
+Outcome: Identified existing architectural strengths and areas for future improvement.
+
+Activity 2: Validation, Security and Integration Review
+
+Prompt: Asked Code0 to inspect registration and task validation, Mongoose ownership checks, frontend/API integration, error handling and README configuration.
+
+Code0 suggestions: Identified validation edge cases, recommended cross-user access tests, highlighted authentication error-handling limitations and suggested improvements to API error messages and Windows setup instructions.
+
+Action taken: Reviewed the recommendations against the existing implementation. No files were modified.
+
+Verification: Examined the relevant Zod schemas, Express controllers, authentication middleware, Axios configuration, React components and environment examples.
+
+Outcome: Obtained a clearer understanding of input validation, user-level authorization, API communication and project configuration.
+
+Independent Verification
+
+Code0 was used as a development and code-review assistant. Its recommendations were checked against the existing source code. Suggested test cases were treated as verification steps, not as completed tests unless independently executed. No implementation changes are claimed from these review-only activities.
 
 ## Known limitations
 - This assessment MVP uses a single-user workspace model; invitations and team roles are not implemented.
 - No real-time updates, file attachments, email notifications or password reset flow.
-- JWT is stored in browser localStorage in this starter implementation; for a production deployment, consider secure HttpOnly cookies, refresh-token rotation, rate limiting and additional security monitoring.
+- JWT is stored in browser localStorage in this implementation. A production deployment could consider secure HttpOnly cookies, refresh-token rotation and additional security monitoring.
 
 ## Screenshots
 
